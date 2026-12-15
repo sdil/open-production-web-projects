@@ -239,6 +239,7 @@ engine
 - [Niex](https://github.com/jonklein/niex) - Niex is an interactive Elixir code notebook with support for embedded media and charting, built with Phoenix LiveView
 - [Crimson Commerce](https://github.com/amacgregor/crimson_commerce) - An open-source Ecommerce platform in Elixir and Phoenix
 - [Keila](https://github.com/pentacent/keila) - Open Source Newsletter Tool, alternative to newsletter tools like Mailchimp or Sendinblue
+- [RetroHexChat](https://github.com/rodrigomarchi/retrohexchat) - IRC-style web chat with a retro mIRC-style interface: channels, slash commands, NickServ/ChanServ as OTP processes, WebRTC calls, retro games and a WebAssembly arcade, built with Phoenix LiveView
 
 ### Plug
 
